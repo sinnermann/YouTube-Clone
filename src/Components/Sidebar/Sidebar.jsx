@@ -1,0 +1,87 @@
+import "./Sidebar.css";
+import home from "../../assets/home.png";
+import game_icon from "../../assets/game_icon.png";
+import automobiles from "../../assets/automobiles.png";
+import sports from "../../assets/sports.png";
+import entertainment from "../../assets/entertainment.png";
+import tech from "../../assets/tech.png";
+import music from "../../assets/music.png";
+import blogs from "../../assets/blogs.png";
+import news from "../../assets/news.png";
+import tony from "../../assets/tony.jpg";
+import natasha from "../../assets/natasha.jpg";
+import steve from "../../assets/steve.jpg";
+import nick from "../../assets/nick.jpg";
+import cameron from "../../assets/cameron.png";
+
+const Sidebar = ({sidebar}) => {
+  return (
+    <div className={`sidebar ${sidebar?"":"small-sidebar"}`}>
+      <div className="shortcut-links">
+        <div className="side-link">
+          <img src={home} alt="home" />
+          <p>Home</p>
+        </div>
+        <div className="side-link">
+          <img src={game_icon} alt="game" />
+          <p>Game</p>
+        </div>
+        <div className="side-link">
+          <img src={automobiles} alt="automobiles" />
+          <p>automobiles</p>
+        </div>
+        <div className="side-link">
+          <img src={sports} alt="sports" />
+          <p>sports</p>
+        </div>
+        <div className="side-link">
+          <img src={entertainment} alt="entertainment" />
+          <p>Entertainemt</p>
+        </div>
+        <div className="side-link">
+          <img src={tech} alt="teck" />
+          <p>Tecknology</p>
+        </div>
+        <div className="side-link">
+          <img src={music} alt="music" />
+          <p>Music</p>
+        </div>
+        <div className="side-link">
+          <img src={blogs} alt="home" />
+          <p>Blogs</p>
+        </div>
+        <div className="side-link">
+          <img src={news} alt="news" />
+          <p>News</p>
+        </div>
+        <hr />
+      </div>
+
+      <div className="subsribed-list">
+        <h3>Subscribed</h3>
+        <div className="side-link">
+          <img src={tony} alt="jack" />
+          <p>Tony Stark</p>
+        </div>
+        <div className="side-link">
+          <img src={natasha} alt="simon" />
+          <p>Natasha Romanoff</p>
+        </div>
+        <div className="side-link">
+          <img src={steve} alt="tom" />
+          <p>Steve Rogers</p>
+        </div>
+        <div className="side-link">
+          <img src={nick} alt="megan" />
+          <p>Nick Fury</p>
+        </div>
+        <div className="side-link">
+          <img src={cameron} alt="cameron" />
+          <p>Nas Daily</p>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Sidebar;
